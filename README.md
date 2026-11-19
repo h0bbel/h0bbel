@@ -11,11 +11,11 @@
 
 # Blog posts from vNinja.net
 <!-- BLOG-POST-LIST:START -->
+- [Encrypting Proxmox&#39;s Cluster Config and Shipping it Offsite](https://vninja.net/2026/11/18/encrypting-proxmoxs-cluster-config-and-shipping-it-offsite/)
+- [Getting Proxmox Backup Server Running, and Keeping a Copy Offsite](https://vninja.net/2026/11/18/getting-proxmox-backup-server-running-and-keeping-a-copy-offsite/)
 - [PCI Resource Mappings for SR-IOV GPU Passthrough on Proxmox VE](https://vninja.net/2026/11/02/pci-resource-mappings-for-sriov-passthrough-on-proxmox-ve/)
 - [Locking Down the Proxmox Management VLAN](https://vninja.net/2026/09/14/locking-down-the-proxmox-management-vlan/)
 - [Introducing Signals](https://vninja.net/2026/09/01/introducing-signals/)
-- [Fronting Proxmox VE With Caddy](https://vninja.net/2026/09/01/fronting-proxmox-ve-with-caddy/)
-- [How I Got Matter Over Thread Working on a Segmented UniFi Network](https://vninja.net/2026/08/17/how-i-got-matter-over-thread-working-on-a-segmented-unifi-network/)
 <!-- BLOG-POST-LIST:END -->
 
 ## GitHub Stats
